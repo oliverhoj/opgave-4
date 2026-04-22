@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>CineFlex Movies</title>
+  </head>
+  <body>
+    <h1>CineFlex Movies</h1>
+    <form>
+      <label for="category-select">Vælg :</label>
+      <select id="category-select">
+        <option value="alle">Alle</option>
+        <option value="science-fiction">Science-fiction</option>
+        <option value="drama">Drama</option>
+        <option value="action">Action</option>
+        <option value="comedy">Comedy</option>
+        <option value="horror">Horror</option>
+        <option value="crime">Crime</option>
+      </select>
+
+      <label for="gsearch"></label>
+      <input type="search" name="" id="gsearch" />
+      <input type="submit" value="Søg" id="search-btn" />
+    </form>
+
+    <section id="movies-container"></section>
+    <script src="js/movies-script.js"></script>
+  </body>
+</html>
